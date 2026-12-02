@@ -6,21 +6,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pitwall Telemetry Engine | Broadcast Cockpit</title>
 
-    <meta name="description" content="Ultra-low latency Formula 1 telemetry replayer with real-time 2D track map, dynamic timing tower, and deep cockpit telemetry.">
+    <meta name="description"
+        content="Ultra-low latency Formula 1 telemetry replayer with real-time 2D track map, dynamic timing tower, and deep cockpit telemetry.">
     <meta name="theme-color" content="#0B0E14">
 
     <!-- Favicon (Inline SVG Racing Emblem) -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230B0E14'/><path d='M20 70 L45 30 L55 30 L80 70 L65 70 L50 46 L35 70 Z' fill='%23FF2A55'/><circle cx='50' cy='32' r='8' fill='%2300E599'/></svg>">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230B0E14'/><path d='M20 70 L45 30 L55 30 L80 70 L65 70 L50 46 L35 70 Z' fill='%23FF2A55'/><circle cx='50' cy='32' r='8' fill='%2300E599'/></svg>">
 
     <!-- Open Graph (Facebook, Discord, LinkedIn, iMessage) -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Pitwall Telemetry Engine | 60 FPS F1 Cockpit">
-    <meta property="og:description" content="Ultra-low latency Formula 1 telemetry replayer with real-time 2D track map, dynamic timing tower, and deep cockpit telemetry.">
+    <meta property="og:description"
+        content="Ultra-low latency Formula 1 telemetry replayer with real-time 2D track map, dynamic timing tower, and deep cockpit telemetry.">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Pitwall Telemetry Engine | 60 FPS F1 Cockpit">
-    <meta name="twitter:description" content="Ultra-low latency Formula 1 telemetry replayer with real-time 2D track map, dynamic timing tower, and deep cockpit telemetry.">
+    <meta name="twitter:description"
+        content="Ultra-low latency Formula 1 telemetry replayer with real-time 2D track map, dynamic timing tower, and deep cockpit telemetry.">
 
     <!-- Modern Broadcast Typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,7 +42,8 @@
     <!-- MISSION CONTROL SPLASH OVERLAY -->
     <div id="mission-control-overlay">
         <div class="mission-control-modal" style="position: relative;">
-            <button id="mc-close-btn" style="display: none; position: absolute; top: 12px; right: 16px; background: none; border: none; color: var(--text-muted); font-size: 16px; cursor: pointer; padding: 4px;">&#x2715;</button>
+            <button id="mc-close-btn"
+                style="display: none; position: absolute; top: 12px; right: 16px; background: none; border: none; color: var(--text-muted); font-size: 16px; cursor: pointer; padding: 4px;">&#x2715;</button>
             <div style="font-size: 24px; font-weight: 800; letter-spacing: 2px; margin-bottom: 4px;">
                 <span style="color: #FF2A55;">PITWALL</span> TELEMETRY
             </div>
@@ -125,7 +130,8 @@
             <div style="display: flex; align-items: center; gap: 12px;">
                 <div id="lap-counter" class="tabular-nums"
                     style="font-family: var(--font-mono); font-weight: 700; font-size: 12px; padding: 4px 10px; border-radius: 4px; background: rgba(255, 255, 255, 0.06); color: var(--text-secondary); border: 1px solid var(--border-subtle); letter-spacing: 0.5px;">
-                    LAP <span id="current-lap-num" style="color: #FFF; font-weight: 800;">--</span> <span style="color: var(--text-muted);">/</span> <span id="total-laps-num">--</span>
+                    LAP <span id="current-lap-num" style="color: #FFF; font-weight: 800;">--</span> <span
+                        style="color: var(--text-muted);">/</span> <span id="total-laps-num">--</span>
                 </div>
                 <div id="flag-indicator"
                     style="font-family: var(--font-mono); font-weight: 800; font-size: 12px; padding: 4px 10px; border-radius: 4px; background: rgba(0, 229, 153, 0.15); color: #00E599; border: 1px solid rgba(0, 229, 153, 0.3);">

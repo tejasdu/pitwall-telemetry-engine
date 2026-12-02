@@ -146,7 +146,7 @@ function connectWebSocket() {
 
             if (frame.type === 'loading') {
                 if (frame.stage === 'preparing' && !state.latestFrame) {
-                    setLoading('Preparing race data… This may take a few minutes.');
+                    setLoading('Preparing race data… This may take one minute.');
                 }
                 return;
             }

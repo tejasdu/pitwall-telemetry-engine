@@ -10,6 +10,7 @@ notes.txt
 report.txt
 .env
 .cache
+.ua
 
 # Virtual environments
 .venv
